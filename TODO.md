@@ -1,0 +1,1 @@
+- [x] Actualizar README.md con descripción, características, instalación y ejecución de la app
